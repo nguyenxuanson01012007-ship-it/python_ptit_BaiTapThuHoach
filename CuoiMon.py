@@ -26,7 +26,6 @@ while True:
 
     choice = input("Nhập lựa chọn: ")
 
-    # CASE 1
     if choice == "1":
 
         if len(player_list) == 0:
